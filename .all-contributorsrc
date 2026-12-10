@@ -1379,6 +1379,16 @@
           "review"
       ]
   }
+,
+  {
+      "login": "snehakalluru",
+      "name": "Kalluru Sneha",
+      "avatar_url": "https://avatars.githubusercontent.com/u/251432987?v=4",
+      "profile": "https://github.com/snehakalluru",
+      "contributions": [
+          "review"
+      ]
+  }
 ],
   "contributorsPerLine": 7,
   "skipCi": true,
